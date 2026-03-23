@@ -4,7 +4,7 @@ import { ChevronLeft, ChevronRight, Edit2, FolderOpen, LayoutGrid, LayoutList, P
 import { OfferModal } from './OfferModal';
 import { KanbanBoard } from './KanbanBoard';
 import { useStore } from '../store';
-import { JobOffer, JobStatus } from '../types';
+import type { JobOffer, JobStatus } from '../types';
 import { APPLICATION_STATUS_LABELS, JOB_STATUS_LABELS } from '../labels';
 
 const TAB_ITEMS: Array<{ label: string; value: 'All' | JobStatus }> = [

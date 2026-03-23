@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Trash2, X } from 'lucide-react';
 import { useStore } from '../store';
-import { JobOffer, JobStatus } from '../types';
+import type { JobOffer, JobStatus } from '../types';
 import { JOB_STATUS_LABELS } from '../labels';
 import { listToEditorText, editorTextToList } from '../utils/text';
 

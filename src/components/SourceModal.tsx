@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import { Trash2, X } from 'lucide-react';
 import { useStore } from '../store';
-import { Source } from '../types';
+import type { Source } from '../types';
 
 interface SourceModalProps {
   isOpen: boolean;

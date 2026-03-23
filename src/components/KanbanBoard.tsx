@@ -1,8 +1,9 @@
 import React from 'react';
-import { DragDropContext, Draggable, Droppable, DropResult } from '@hello-pangea/dnd';
+import type { DropResult } from '@hello-pangea/dnd';
+import { DragDropContext, Draggable, Droppable } from '@hello-pangea/dnd';
 import { Calendar, Edit2, FolderOpen } from 'lucide-react';
 import { useStore } from '../store';
-import { JobOffer, JobStatus } from '../types';
+import type { JobOffer, JobStatus } from '../types';
 import { JOB_STATUS_LABELS } from '../labels';
 
 const COLUMNS: JobStatus[] = ['New', 'To Review', 'Accepted', 'Rejected', 'Archived'];

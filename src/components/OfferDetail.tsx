@@ -17,7 +17,7 @@ import {
   Copy,
 } from 'lucide-react';
 import { useStore } from '../store';
-import { AiDraftKind, GenerateOfferDraftRequest, JobOffer } from '../types';
+import type { AiDraftKind, GenerateOfferDraftRequest, JobOffer } from '../types';
 import { APPLICATION_STATUS_LABELS, JOB_STATUS_LABELS } from '../labels';
 
 interface OfferDetailProps {

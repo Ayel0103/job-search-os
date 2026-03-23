@@ -13,7 +13,7 @@ import {
   X,
 } from 'lucide-react';
 import { useStore } from '../store';
-import {
+import type {
   ExtractProfileFromCvResult,
   ProfileData,
   ProfileDocument,

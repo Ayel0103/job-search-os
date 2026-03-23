@@ -1,4 +1,4 @@
-import { ApplicationStatus, JobStatus } from './types';
+import type { ApplicationStatus, JobStatus } from './types';
 
 export const JOB_STATUS_LABELS: Record<JobStatus, string> = {
   New: 'Nouvelle',

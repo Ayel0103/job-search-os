@@ -5,7 +5,7 @@ import React, {
   useMemo,
   useState,
 } from 'react';
-import {
+import type {
   Activity,
   AiDraft,
   ApplicationStatus,
@@ -82,6 +82,7 @@ const JOB_STATUSES: JobStatus[] = [
   'Rejected',
   'Archived',
 ];
+// eslint-disable-next-line react-refresh/only-export-components
 export const APPLICATION_STATUSES: ApplicationStatus[] = [
   'Draft',
   'Ready to Send',
@@ -1008,6 +1009,7 @@ export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({
   );
 };
 
+// eslint-disable-next-line react-refresh/only-export-components
 export const useStore = () => {
   const context = useContext(StoreContext);
 

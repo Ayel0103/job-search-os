@@ -1,4 +1,4 @@
-import { Activity, JobApplication, JobOffer, ProfileData, Source } from './types';
+import type { Activity, JobApplication, JobOffer, ProfileData, Source } from './types';
 
 export const MOCK_OFFERS: JobOffer[] = [
   {

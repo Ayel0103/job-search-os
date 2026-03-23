@@ -13,7 +13,7 @@ import {
   Trees,
 } from 'lucide-react';
 import { useStore } from '../store';
-import { Source } from '../types';
+import type { Source } from '../types';
 import { SourceModal } from './SourceModal';
 
 function getSourceIcon(iconName: Source['icon']) {

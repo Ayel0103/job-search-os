@@ -2,7 +2,7 @@ import React from 'react';
 import { motion } from 'motion/react';
 import { AlertTriangle, CalendarClock, CheckCircle2, Clock3, FolderOpen, MessageSquareMore } from 'lucide-react';
 import { useStore, APPLICATION_STATUSES } from '../store';
-import { ApplicationStatus, JobApplication, JobOffer } from '../types';
+import type { ApplicationStatus, JobApplication, JobOffer } from '../types';
 import { APPLICATION_STATUS_LABELS } from '../labels';
 
 type ApplicationRow = {

@@ -2,7 +2,7 @@ import React from 'react';
 import { motion } from 'motion/react';
 import { ArrowRight, CheckCircle2, Clock3, FolderOpen, Inbox, ListTodo, RefreshCcw } from 'lucide-react';
 import { useStore } from '../store';
-import { JobStatus } from '../types';
+import type { JobStatus } from '../types';
 import { APPLICATION_STATUS_LABELS, JOB_STATUS_LABELS } from '../labels';
 
 export const Dashboard: React.FC<{

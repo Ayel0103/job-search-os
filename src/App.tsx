@@ -7,7 +7,7 @@ import React, { Suspense, lazy, useState } from 'react';
 import { ErrorBoundary } from './components/ErrorBoundary';
 import { Sidebar, TopBar } from './components/Navigation';
 import { StoreProvider, useStore } from './store';
-import { JobStatus } from './types';
+import type { JobStatus } from './types';
 
 const Dashboard = lazy(() =>
   import('./components/Dashboard').then((module) => ({
